@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sirloin Steak</title>
+</head>
+
+<body>
+
+	<h1>Sirloin Steak</h1>
+	<a href="../index.html">Home</a> <img src="../images/sirloin-steak.jpg" 
+    alt="one raw sirloin steak presented in a glass dish 
+    unsliced with a bowl of marinade presented with a whisk 
+    ready to prepare" width="500" height="500">
+</body>
+</html>

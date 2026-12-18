@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Olive Oil</title>
+</head>
+
+<body>
+
+	<h1>Olive Oil</h1>
+	<a href="../index.html">Home</a> <img src="../images/olive-oil.jpg" 
+    alt="bottle of olive oil with a small bowl of olive oil and garnished 
+    with olives and olive leaves" width="500" height="500">
+</body>
+</html>

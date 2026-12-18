@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salt</title>
+</head>
+
+<body>
+
+	<h1>Salt</h1>
+	<a href="../index.html">Home</a> <img src="../images/salt.jpg" 
+    alt="a small glass bowl of salt" 
+    width="500" height="500">
+</body>
+</html>
